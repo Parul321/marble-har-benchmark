@@ -1,0 +1,2 @@
+Model, Accuracy, Accuracy_Std, F1, F1_Std
+LSTM: Accuracy=0.7091 (+/-0.0542), F1=0.6919 (+/-0.0555)
