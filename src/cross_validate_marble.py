@@ -6,6 +6,7 @@ from sklearn.model_selection import StratifiedKFold
 from sklearn.metrics import accuracy_score, f1_score
 
 from baseline_lstm_marble import LSTMClassifier
+from har_transformer_marble import HARTransformer
 
 DATA_DIR = "../data/processed"
 N_FOLDS = 5
@@ -104,7 +105,12 @@ def main():
         lambda: LSTMClassifier(n_features, HIDDEN_SIZE, num_classes),
         X, y, device
     )
-
+    print("=== HAR-Transformer ===")
+    results["HAR-Transformer"] = run_cross_validation(
+        "HAR-Transformer",
+        lambda: HARTransformer(n_features, num_classes),
+        X, y, device
+    )
     print("\n===== FINAL SUMMARY (5-fold cross-validated) =====")
     with open("../results/cross_validation_summary.txt", "w") as f:
         f.write("Model, Accuracy, Accuracy_Std, F1, F1_Std\n")
