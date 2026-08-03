@@ -1,9 +1,9 @@
-5-Fold Cross-Validation Summary
+Fold Cross-Validation Summary
 ==================================================
 
-LSTM                     Accuracy: 0.6995 ± 0.0484  Weighted F1: 0.6862 ± 0.0452
-HAR-Transformer          Accuracy: 0.6340 ± 0.0420  Weighted F1: 0.6209 ± 0.0509
-TranHAR                  Accuracy: 0.6306 ± 0.0421  Weighted F1: 0.6064 ± 0.0369
-CNN-BiGRU-Transformer    Accuracy: 0.6505 ± 0.0478  Weighted F1: 0.6151 ± 0.0451
-Mamba-HAR                Accuracy: 0.6603 ± 0.0461  Weighted F1: 0.6421 ± 0.0484
-Two-Branch               Accuracy: 0.6929 ± 0.0476  Weighted F1: 0.6776 ± 0.0469
+LSTM                     Accuracy: 0.6995 ï¿½ 0.0484  Weighted F1: 0.6862 ï¿½ 0.0452
+HAR-Transformer          Accuracy: 0.6340 ï¿½ 0.0420  Weighted F1: 0.6209 ï¿½ 0.0509
+TranHAR                  Accuracy: 0.6306 ï¿½ 0.0421  Weighted F1: 0.6064 ï¿½ 0.0369
+CNN-BiGRU-Transformer    Accuracy: 0.6505 ï¿½ 0.0478  Weighted F1: 0.6151 ï¿½ 0.0451
+Mamba-HAR                Accuracy: 0.6603 ï¿½ 0.0461  Weighted F1: 0.6421 ï¿½ 0.0484
+Two-Branch               Accuracy: 0.6929 ï¿½ 0.0476  Weighted F1: 0.6776 ï¿½ 0.0469
