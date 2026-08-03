@@ -1,0 +1,2 @@
+Accuracy: 0.6613
+Weighted F1: 0.6365
